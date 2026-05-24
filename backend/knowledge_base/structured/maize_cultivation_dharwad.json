@@ -1,0 +1,135 @@
+{
+    "crop": "Maize",
+    "region": "Dharwad / North Karnataka",
+    "spacing_standards": {
+        "hybrid_maize": {
+            "row_spacing_cm": "60-75",
+            "plant_spacing_cm": "20-25"
+        },
+        "rainfed_maize": {
+            "row_spacing_cm": "60",
+            "plant_spacing_cm": "20"
+        },
+        "irrigated_maize": {
+            "row_spacing_cm": "75",
+            "plant_spacing_cm": "20"
+        },
+        "recommended_common_spacing": [
+            "60 x 20 cm",
+            "75 x 20 cm for hybrids"
+        ]
+    },
+    "seed_rate": {
+        "hybrid_maize": "7-8 kg/acre",
+        "sweet_corn": "3-4 kg/acre",
+        "baby_corn": "10 kg/acre",
+        "popcorn": "5 kg/acre",
+        "normal_maize_karnataka": "8-10 kg/acre"
+    },
+    "sowing_depth": {
+        "black_soil": "4-5 cm",
+        "red_soil": "3-4 cm",
+        "ridge_and_furrow": "5-6 cm",
+        "general_recommendation": "3-5 cm"
+    },
+    "irrigation_schedule": {
+        "critical_stages": [
+            {
+                "stage": "Germination",
+                "days_after_sowing": "0-5 DAS"
+            },
+            {
+                "stage": "Knee-high stage",
+                "days_after_sowing": "20-25 DAS"
+            },
+            {
+                "stage": "Tasseling",
+                "days_after_sowing": "45-55 DAS"
+            },
+            {
+                "stage": "Silking",
+                "days_after_sowing": "55-65 DAS"
+            },
+            {
+                "stage": "Grain filling",
+                "days_after_sowing": "70-85 DAS"
+            }
+        ],
+        "most_critical_stages": [
+            "Tasseling",
+            "Silking",
+            "Grain filling"
+        ],
+        "seasonal_frequency": {
+            "summer": "every 7-8 days",
+            "rabi": "every 10-12 days",
+            "kharif": "supplemental irrigation during rainfall deficit"
+        }
+    },
+    "fertilizer_schedule": {
+        "recommended_npk_per_acre": {
+            "urea": "110-120 kg",
+            "dap": "45-50 kg",
+            "mop": "20-25 kg",
+            "zinc_sulphate": "10 kg"
+        },
+        "split_application_schedule": {
+            "basal_dose_at_sowing": "Full DAP + Full MOP + 1/3 Urea",
+            "knee_high_stage": "1/3 Urea",
+            "pre_tasseling_stage": "Remaining 1/3 Urea"
+        },
+        "organic_addition": {
+            "fym": "3-4 tons/acre before sowing"
+        }
+    },
+    "crop_stages": [
+        {
+            "stage": "Germination",
+            "approx_days": "4-7 days"
+        },
+        {
+            "stage": "Seedling stage",
+            "approx_days": "7-20 DAS"
+        },
+        {
+            "stage": "Knee-high stage",
+            "approx_days": "20-35 DAS"
+        },
+        {
+            "stage": "Grand growth stage",
+            "approx_days": "35-50 DAS"
+        },
+        {
+            "stage": "Tasseling",
+            "approx_days": "45-55 DAS"
+        },
+        {
+            "stage": "Silking",
+            "approx_days": "55-65 DAS"
+        },
+        {
+            "stage": "Grain filling",
+            "approx_days": "65-90 DAS"
+        },
+        {
+            "stage": "Physiological maturity",
+            "approx_days": "95-120 DAS"
+        }
+    ],
+    "additional_dharwad_specific_practices": {
+        "suitable_soil": [
+            "Black cotton soil",
+            "Well-drained loamy soil"
+        ],
+        "soil_ph": "5.5-7.5",
+        "sowing_seasons": {
+            "kharif": "June-July",
+            "rabi": "October-November",
+            "summer": "January-February"
+        },
+        "mainly_grown": [
+            "Kharif maize",
+            "Rainfed hybrid maize"
+        ]
+    }
+}
